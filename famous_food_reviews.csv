@@ -1,0 +1,91 @@
+PRODUCT,DATE,SUMMARY,Sentiment
+Biryani,2024-08-24,"Neither good nor bad, just fine.",Neutral
+Tacos,2024-08-16,Too salty and overcooked.,Negative
+Ramen,2025-01-17,The worst dish I’ve ever had.,Negative
+Adobo,2024-11-19,Absolutely delicious and flavorful!,Positive
+Carbonara,2024-10-06,Too salty and overcooked.,Negative
+Croissant,2024-11-24,Too salty and overcooked.,Negative
+Lechon,2024-10-04,Average taste and portion.,Neutral
+Tacos,2024-10-21,Perfectly cooked and seasoned.,Positive
+Adobo,2025-01-30,I didn’t like the taste.,Negative
+Croissant,2024-05-23,Absolutely delicious and flavorful!,Positive
+Carbonara,2024-06-08,Average taste and portion.,Neutral
+Croissant,2024-11-25,Average taste and portion.,Neutral
+Sisig,2025-01-30,Absolutely delicious and flavorful!,Positive
+Sisig,2024-08-20,"It was okay, nothing special.",Neutral
+Lechon,2025-01-02,"It was okay, nothing special.",Neutral
+Croissant,2024-12-25,I didn’t like the taste.,Negative
+Pizza,2024-08-09,I didn’t like the taste.,Negative
+Pho,2024-10-27,"Neither good nor bad, just fine.",Neutral
+Lechon,2025-01-05,Perfectly cooked and seasoned.,Positive
+Lechon,2024-12-09,Absolutely delicious and flavorful!,Positive
+Carbonara,2024-07-22,Average taste and portion.,Neutral
+Pho,2024-09-16,"Neither good nor bad, just fine.",Neutral
+Ramen,2024-06-15,Would definitely order again.,Positive
+Pizza,2024-04-23,"It was okay, nothing special.",Neutral
+Biryani,2024-07-12,"It was okay, nothing special.",Neutral
+Lechon,2024-12-09,Could use a bit more flavor.,Neutral
+Pizza,2024-12-14,Could use a bit more flavor.,Neutral
+Pho,2024-04-09,Loved every bite of it.,Positive
+Lechon,2025-01-12,The worst dish I’ve ever had.,Negative
+Carbonara,2024-06-14,Would definitely order again.,Positive
+Tacos,2024-09-12,"Neither good nor bad, just fine.",Neutral
+Carbonara,2024-12-08,Average taste and portion.,Neutral
+Biryani,2024-04-27,The worst dish I’ve ever had.,Negative
+Croissant,2024-05-18,Too salty and overcooked.,Negative
+Sushi,2024-10-16,Would not recommend to anyone.,Negative
+Adobo,2024-09-18,Would not recommend to anyone.,Negative
+Croissant,2024-07-11,Too salty and overcooked.,Negative
+Pho,2024-06-23,Could use a bit more flavor.,Neutral
+Adobo,2024-08-06,Very disappointing experience.,Negative
+Sushi,2024-12-23,Too salty and overcooked.,Negative
+Adobo,2024-05-28,The worst dish I’ve ever had.,Negative
+Pho,2024-10-14,I didn’t like the taste.,Negative
+Sushi,2025-01-31,"It was okay, nothing special.",Neutral
+Biryani,2024-02-23,Would definitely order again.,Positive
+Sisig,2024-04-25,Average taste and portion.,Neutral
+Adobo,2024-07-01,Absolutely delicious and flavorful!,Positive
+Lechon,2024-01-13,Absolutely delicious and flavorful!,Positive
+Adobo,2024-01-07,"It was okay, nothing special.",Neutral
+Sisig,2024-08-11,Could use a bit more flavor.,Neutral
+Lechon,2024-09-16,Perfectly cooked and seasoned.,Positive
+Lechon,2024-03-13,Would definitely order again.,Positive
+Pho,2024-12-22,Too salty and overcooked.,Negative
+Pizza,2024-08-11,Loved every bite of it.,Positive
+Biryani,2024-07-08,Perfectly cooked and seasoned.,Positive
+Croissant,2024-02-27,"It was okay, nothing special.",Neutral
+Pho,2024-06-26,I didn’t like the taste.,Negative
+Ramen,2024-09-07,"Neither good nor bad, just fine.",Neutral
+Pizza,2024-09-14,"It was okay, nothing special.",Neutral
+Carbonara,2024-07-24,"Neither good nor bad, just fine.",Neutral
+Sisig,2024-09-24,Not bad but not great either.,Neutral
+Croissant,2024-02-11,Too salty and overcooked.,Negative
+Adobo,2024-04-11,Not bad but not great either.,Neutral
+Croissant,2024-08-23,Could use a bit more flavor.,Neutral
+Lechon,2024-12-10,"It was okay, nothing special.",Neutral
+Sushi,2024-06-02,Absolutely delicious and flavorful!,Positive
+Sushi,2024-07-27,I didn’t like the taste.,Negative
+Croissant,2024-11-30,Would not recommend to anyone.,Negative
+Sushi,2024-04-25,Would not recommend to anyone.,Negative
+Pizza,2024-01-04,Could use a bit more flavor.,Neutral
+Croissant,2024-07-23,Would definitely order again.,Positive
+Lechon,2024-09-29,Very disappointing experience.,Negative
+Carbonara,2024-08-30,Not bad but not great either.,Neutral
+Sushi,2024-10-31,Would not recommend to anyone.,Negative
+Ramen,2024-10-25,Average taste and portion.,Neutral
+Tacos,2024-03-06,"Neither good nor bad, just fine.",Neutral
+Sushi,2024-11-06,Average taste and portion.,Neutral
+Sisig,2024-08-25,Perfectly cooked and seasoned.,Positive
+Carbonara,2024-09-05,Absolutely delicious and flavorful!,Positive
+Pizza,2024-01-19,Perfectly cooked and seasoned.,Positive
+Ramen,2024-10-30,Would definitely order again.,Positive
+Adobo,2024-03-26,Could use a bit more flavor.,Neutral
+Sisig,2024-11-09,Would not recommend to anyone.,Negative
+Adobo,2024-07-25,"Neither good nor bad, just fine.",Neutral
+Sisig,2024-06-01,"Neither good nor bad, just fine.",Neutral
+Croissant,2024-04-14,Perfectly cooked and seasoned.,Positive
+Croissant,2024-07-28,"It was okay, nothing special.",Neutral
+Tacos,2024-12-22,Would definitely order again.,Positive
+Carbonara,2024-01-26,"Neither good nor bad, just fine.",Neutral
+Sushi,2024-05-20,Absolutely delicious and flavorful!,Positive
+Croissant,2024-09-16,Perfectly cooked and seasoned.,Positive

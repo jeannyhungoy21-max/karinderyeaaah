@@ -1,0 +1,10 @@
+streamlit
+pandas
+plotly
+bcrypt
+python-dotenv
+openai
+python-dotenv
+google-generativeai
+python-dotenv
+google-api-python-client
